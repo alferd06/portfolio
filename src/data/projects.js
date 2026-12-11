@@ -29,6 +29,20 @@ export const projects = [
       githubUrl: '#',
     },
     {
+      id: 7,
+      title: 'DiViLab Health Monitoring App',
+      icon: 'monitor_heart',
+      category: 'mobile',
+      problem:
+        'Timed technical test: rebuild a health-monitoring app in Flutter from a given mockup, with a local SQLite database and an external API.',
+      solution:
+        'Solo-built registration and login, simulated glucose and blood pressure readings saved to SQLite, 7-day history with PDF report export, and a user list fetched from a REST API.',
+      impact:
+        'A working end-to-end app in one day, plus hands-on practice with async/await, FutureBuilder, and timers. A practice project, not a released product.',
+      stack: ['Flutter', 'Dart', 'SQLite', 'REST API'],
+      githubUrl: 'https://github.com/alferd06/divilab_app',
+    },
+    {
     id: 3,
     title: 'GDP vs. Public Health Indicators',
     icon: 'monitoring',
